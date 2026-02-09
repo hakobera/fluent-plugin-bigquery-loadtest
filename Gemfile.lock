@@ -24,8 +24,12 @@ GEM
       serverengine
       thor
     extlib (0.9.16)
-    faraday (0.9.0)
-      multipart-post (>= 1.2, < 3)
+    faraday (2.14.1)
+      faraday-net_http (>= 2.0, < 3.5)
+      json
+      logger
+    faraday-net_http (3.4.2)
+      net-http (~> 0.5)
     fluent-logger (0.4.9)
       msgpack (>= 0.4.4, < 0.6.0, != 0.5.3, != 0.5.2, != 0.5.1, != 0.5.0)
       yajl-ruby (~> 1.0)
@@ -60,10 +64,12 @@ GEM
     jwt (1.0.0)
     launchy (2.4.2)
       addressable (~> 2.3)
+    logger (1.7.0)
     ltsv (0.1.0)
     msgpack (0.5.8)
     multi_json (1.10.1)
-    multipart-post (2.0.0)
+    net-http (0.9.1)
+      uri (>= 0.11.1)
     retriable (1.4.1)
     serverengine (1.5.9)
       sigdump (~> 0.2.2)
@@ -74,6 +80,7 @@ GEM
       jwt (>= 0.1.5)
       multi_json (>= 1.0.0)
     thor (0.19.1)
+    uri (1.1.1)
     uuidtools (2.1.5)
     yajl-ruby (1.2.1)
 
